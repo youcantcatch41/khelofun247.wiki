@@ -2,7 +2,7 @@ Some films entertain audiences for a few hours, while others continue to inspire
 
 Directed by Christopher Nolan, *Interstellar* takes audiences on a journey beyond Earth while exploring themes of family, survival, time, and humanity's future. The film combines scientific ideas with powerful human emotions, creating a cinematic experience that continues to attract audiences around the world.
 
-Its influence can still be seen in discussions about modern filmmaking and the evolution of science fiction within global cinema.
+Its influence can still be seen in discussions about [modern filmmaking](https://khelofun.org) and the evolution of science fiction within global cinema.
 
 # The Story Behind Interstellar
 
@@ -102,7 +102,7 @@ The film is discussed because of its story, scientific concepts, visual presenta
 
 This lasting interest is one of the qualities that separates memorable cinema from ordinary entertainment.
 
-The film's legacy also demonstrates the continuing power of ambitious filmmaking. When directors take creative risks and focus on meaningful storytelling, their work can remain relevant for many years.
+The film's legacy also demonstrates the continuing power of [ambitious filmmaking](https://khelofun.org). When directors take creative risks and focus on meaningful storytelling, their work can remain relevant for many years.
 
 ## Conclusion
 
@@ -113,4 +113,3 @@ Through ambitious filmmaking, powerful performances, impressive visuals, and emo
 Its lasting popularity shows that audiences continue to appreciate films that challenge the imagination while remaining connected to universal human experiences.
 
 As the global film industry continues to evolve, *Interstellar* remains a strong example of how cinematic storytelling can combine science, emotion, technology, and creativity into one unforgettable experience.
-
